@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
+body {
+    background-color: #5c2121;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    min-height: 500px;
+    max-width: 500px;
+    font-family: "Bitcount Grid Double", system-ui;
+    text-align: center;
+    background-color: #703e3e73;
+    border-radius: 10px;
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding-bottom: 80px;
+    box-shadow: 0 4px 8px rgba(24, 24, 24, 0.1);
+     transition: transform 0.8s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.8s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 16px rgba(24, 24, 24, 0.2);
+}
+.card h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #000000;
+}
+.card p {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #000000;
+}
+.btn{
+    margin: 5px;
+    display: inline-block;
+    text-decoration: none;
+    color: #b803ff;
+    transition: color 0.3s ease;
+    border: 2px solid #552020;
+    border-radius: 8px;
+    padding: 5px 30px;
+    font-size: 30px;
+}
+.card a:hover {
+    color: #b1abab;
+    background-color: #552020;
+    box-shadow: 0 8px 16px rgba(24, 24, 24, 0.2)
+}
+.change-btn{
+    margin: 5px;
+    display: inline-block;
+    text-decoration: none;
+    color: #ead8f1;
+    transition: color 0.3s ease;
+    border: 2px solid #552020;
+    border-radius: 8px;
+    padding: 5px 30px;
+    font-size: 18px;
+}
